@@ -174,7 +174,7 @@ python app.py
 
 ## 📌 Author
 
-👤 Umang Singh
+👤 Shubham Agarwal
 
 ---
 
