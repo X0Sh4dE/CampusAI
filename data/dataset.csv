@@ -1,0 +1,152 @@
+query,intent
+Hello,greeting
+Hi,greeting
+Hey,greeting
+Good morning,greeting
+Good evening,greeting
+How are you,greeting
+Hii,greeting
+Sup,greeting
+Yo,greeting
+
+When is the exam,exam
+Exam schedule,exam
+When are exams,exam
+What is the exam date,exam
+When is the test,exam
+Exam timetable,exam
+Exam dates please,exam
+Internal exam schedule,exam
+Final exam schedule,exam
+Semester exam dates,exam
+
+How to apply for hostel,hostel
+Hostel availability,hostel
+Hostel fees,hostel
+Is hostel available,hostel
+Room in hostel,hostel
+Hostel allotment,hostel
+Hostel application form,hostel
+Hostel rules,hostel
+I need hostel accommodation,hostel
+
+Fee payment,fees
+How to pay fees,fees
+Fee due date,fees
+Pending fees,fees
+Fee receipt,fees
+Tuition fees,fees
+Scholarship fee waiver,fees
+Fee structure,fees
+Online fee payment,fees
+
+Attendance shortage,attendance
+My attendance is low,attendance
+Attendance problem,attendance
+Attendance criteria,attendance
+Minimum attendance,attendance
+I have low attendance,attendance
+Attendance percentage,attendance
+Attendance portal,attendance
+
+Scholarship,scholarship
+Scholarship apply,scholarship
+Scholarship eligibility,scholarship
+How to get scholarship,scholarship
+Scholarship amount,scholarship
+Merit scholarship,scholarship
+Government scholarship,scholarship
+Scholarship last date,scholarship
+Scholarship documents,scholarship
+
+Result,result
+Check result,result
+My result is not showing,result
+Marksheet,result
+Grade card,result
+Semester result,result
+How to see result,result
+Result portal,result
+Revaluation request,result
+
+Library,library
+Library card,library
+Book issue,library
+Library timing,library
+Library login,library
+Library membership,library
+How to issue book,library
+Return book,library
+Library portal,library
+
+Internship,internship
+Internship opportunities,internship
+How to get internship,internship
+Internship certificate,internship
+Internship portal,internship
+Company for internship,internship
+Placement internship,internship
+Summer internship,internship
+
+Placement,placement
+Campus placement,placement
+Placement drive,placement
+Company visiting campus,placement
+Placement eligibility,placement
+Placement cell contact,placement
+Job placement,placement
+Placement schedule,placement
+
+Leave application,leave
+How to apply leave,leave
+Medical leave,leave
+Leave approval,leave
+Leave form,leave
+Leave application format,leave
+Sick leave,leave
+
+Assignment,assignment
+Assignment submission,assignment
+Assignment deadline,assignment
+How to submit assignment,assignment
+Online assignment portal,assignment
+Assignment extension,assignment
+Project submission,assignment
+
+ID card,id_card
+College ID card,id_card
+I lost my ID card,id_card
+New ID card,id_card
+ID card reissue,id_card
+Student ID,id_card
+ID card duplicate,id_card
+
+Timetable,timetable
+Class schedule,timetable
+Lecture timetable,timetable
+My timetable,timetable
+Class timing,timetable
+Timetable for semester,timetable
+
+Transport,transport
+Bus pass,transport
+College bus,transport
+Bus route,transport
+Bus timing,transport
+Transport facility,transport
+Bus pass apply,transport
+
+Grievance,grievance
+Complaint,grievance
+Ragging complaint,grievance
+I want to file complaint,grievance
+Grievance portal,grievance
+Submit grievance,grievance
+Harassment complaint,grievance
+
+Bye,goodbye
+Thank you,goodbye
+Thanks,goodbye
+Goodbye,goodbye
+That is all,goodbye
+See you,goodbye
